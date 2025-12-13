@@ -2,7 +2,7 @@
   "name": "hajela-ias-portal",
   "version": "1.0.0",
   "scripts": {
-    "dev": "vite",
+    "start": "vite",
     "build": "vite build",
     "server": "node backend/server.js"
   },
