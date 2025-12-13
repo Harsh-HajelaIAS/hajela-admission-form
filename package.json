@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "scripts": {
     "start": "vite",
+    "dev": "vite preview",
     "build": "vite build",
     "server": "node backend/server.js"
   },
